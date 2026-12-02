@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nimra 🎂</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
+body{background:#FFE6F0;text-align:center;overflow-x:hidden}
+.envelope{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(180deg,#FF8FB8,#FFE6F0);position:fixed;width:100%;z-index:100;transition:0.8s}
+.envelope.hide{transform:translateY(-100%);opacity:0;pointer-events:none}
+.env{font-size:110px;animation:bounce 1s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+.open-btn{background:#FF2E7E;color:#fff;border:none;padding:16px 40px;border-radius:30px;font-size:19px;margin-top:20px;cursor:pointer;box-shadow:0 8px 20px rgba(255,46,126,.5)}
+.main{padding:20px;max-width:500px;margin:auto}
+h1{font-size:44px;color:#FF2E7E}
+.date-badge{background:#FF2E7E;color:#fff;display:inline-block;padding:9px 22px;border-radius:20px;margin:10px;font-weight:bold}
+.two-dp{display:flex;justify-content:center;align-items:center;gap:8px;margin:25px 0}
+.dp-box{text-align:center}
+.dp-img{width:155px;height:155px;border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+.dp-name{margin-top:8px;font-weight:bold;font-size:16px}
+.heart{font-size:45px;animation:beat 1s infinite;margin-top:-20px}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.3)}}
+.card{background:#fff;border-radius:22px;padding:25px;margin:20px 0;box-shadow:0 5px 20px rgba(0,0,0,.1);text-align:left;line-height:1.9}
+.card h3{color:#FF2E7E;text-align:center;margin-bottom:10px}
+.reason{background:#FFF0F6;padding:12px;border-radius:15px;margin:8px 0}
+.btn{background:#FF2E7E;color:#fff;border:none;padding:15px 32px;border-radius:30px;font-size:17px;cursor:pointer;margin:10px}
+.music-btn{position:fixed;bottom:20px;right:20px;width:55px;height:55px;border-radius:50%;background:#FF2E7E;color:#fff;border:none;font-size:24px;z-index:99;box-shadow:0 5px 15px rgba(0,0,0,.3);cursor:pointer}
+.footer{padding:20px;color:#888}
+.petal{position:fixed;top:-30px;z-index:999;pointer-events:none;border-radius:50% 0 50% 0;opacity:0.9}
+.flower{position:fixed;top:-40px;z-index:999;pointer-events:none;width:28px;height:28px}
+.flower::before,.flower::after{content:'';position:absolute;width:28px;height:28px;border-radius:50%;background:inherit;opacity:0.9}
+.flower::before{left:-14px}
+.flower::after{top:-14px}
+.flower-center{position:absolute;width:10px;height:10px;background:#FFD700;border-radius:50%;left:9px;top:9px;z-index:2}
+</style>
+</head>
+<body>
+
+<audio id="song" loop>
+  <source src="song.mp3" type="audio/mpeg">
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" id="musicBtn" onclick="toggleSong()">🎵</button>
+
+<div class="envelope" id="envelope">
+  <div class="env">💌</div>
+  <h2 style="font-size:30px">For My Jannn ❤️</h2>
+  <p style="color:#555;margin-top:8px">3 December 2005... Ek Surprise Hai!</p>
+  <button class="open-btn" onclick="openCard()">Tap To Open 💖</button>
+  <p style="margin-top:15px;font-size:13px;color:#888"></p>
+</div>
+
+<div class="main">
+  <div style="font-size:55px">🎈 🎂 🎈</div>
+  <p style="letter-spacing:4px;color:#888;margin-top:10px">HAPPY BIRTHDAY</p>
+  <h1>Tahira 🎂</h1>
+  <div class="date-badge">✨ 3 DECEMBER 2005 ✨</div>
+  <p style="font-size:20px;font-weight:bold">Meri Bestie, Meri Jannn ❤️</p>
+
+  <div class="two-dp">
+    <div class="dp-box">
+      <img src="me.jpeg" class="dp-img" alt="Anaya">
+      <div class="dp-name">Anaya ❤️</div>
+    </div>
+    <div class="heart">❤️</div>
+    <div class="dp-box">
+      <img src="tahira.jpeg" class="dp-img" alt="Nimra">
+      <div class="dp-name">Nimra 🎂</div>
+    </div>
+  </div>
+  <p style="font-weight:bold;color:#FF2E7E">Besties Forever ♾️</p>
+
+  <div class="card">
+    <h3>💌 Meri Jannn Ke Liye</h3>
+    <p>Happy Birthday meri jannn! 🎉<br><br>
+    Aaj 3 December 2005 wali meri jannn Nimra ka birthday hai! Tum meri life ki sab se achi dost ho.<br><br>
+    Allah tumhe hamesha khush rakhe, tumhari har dua qabool ho. Ameen 🤲<br><br>
+    <b>- Tumhari Bestie, Tumhari Jannn Anaya ❤️</b></p>
+  </div>
+
+  <div class="card">
+    <h3>✨ Tum Kyun Best Ho?</h3>
+    <div class="reason">🌸 Tum meri har baat samajhti ho</div>
+    <div class="reason">😂 Tumhare saath hasna sab se best lagta hai</div>
+    <div class="reason">💖 Tum hamesha mere saath hoti ho</div>
+    <div class="reason">🎂 Tum meri jannn ho, meri favourite ho</div>
+  </div>
+
+  <div style="font-size:90px">🎂</div>
+  <button class="btn" onclick="blow()">🎂 Cake Kaato!</button>
+  <p id="msg" style="font-weight:bold;color:#FF2E7E;margin-top:10px"></p>
+
+  <div class="card" style="text-align:center">
+    <h3>🎁 Mera Wada</h3>
+    <p>Chahe kuch bhi ho jaye,<br>Me hamesha tumhari bestie rahungi!<br>Tum meri jannn ho!</p>
+    <p style="font-size:26px;font-weight:bold;color:#FF2E7E">Forever ♾️</p>
+  </div>
+
+  <div class="footer">Made with ❤️ for Nimra<br>Happy Birthday - 3 December 2005<br>From Anaya - My Jannn ❤️</div>
+</div>
+
+<script>
+let playing=false;
+function openCard(){
+  document.getElementById('envelope').classList.add('hide');
+  playSong();
+  startFlowers();
+  setInterval(startFlowers, 4000);
+}
+function startFlowers(){
+  let colors=['#FF8FB8','#FF2E7E','#FFC0D9','#FFFFFF','#FF69B4','#F472B6'];
+  for(let i=0;i<35;i++){
+    setTimeout(()=>{
+      let isFlower = Math.random() > 0.5;
+      let el = document.createElement('div');
+      let color = colors[Math.floor(Math.random()*colors.length)];
+      let left = Math.random()*100;
+      let size = 12 + Math.random()*20;
+      let duration = 3 + Math.random()*3;
+      if(isFlower){
+        el.className='flower';
+        el.style.left=left+'vw';
+        el.style.background=color;
+        el.style.width=size+'px'; el.style.height=size+'px';
+        let c=document.createElement('div'); c.className='flower-center'; el.appendChild(c);
+      }else{
+        el.className='petal';
+        el.style.left=left+'vw';
+        el.style.background=color;
+        el.style.width=size+'px'; el.style.height=size+'px';
+      }
+      el.style.transition=`top ${duration}s linear, transform ${duration}s linear`;
+      document.body.appendChild(el);
+      setTimeout(()=>{ el.style.top='105vh'; el.style.transform=`rotate(${360+Math.random()*360}deg) translateX(${Math.random()*80-40}px)`; },50);
+      setTimeout(()=>{ el.remove(); }, duration*1000+200);
+    }, i*120);
+  }
+}
+function playSong(){let a=document.getElementById('song');a.play().catch(()=>{});playing=true;document.getElementById('musicBtn').innerHTML='⏸️';}
+function toggleSong(){let a=document.getElementById('song');if(playing){a.pause();playing=false;document.getElementById('musicBtn').innerHTML='🎵';}else{playSong();}}
+function blow(){
+  startFlowers();
+  document.getElementById('msg').innerHTML='🎉 Happy Birthday Nimra Meri Jannn!! 🎂❤️';
+  alert('Happy Birthday Nimra! 🎂❤️ - 3 December 2005');
+}
+</script>
+</body>
+</html>
